@@ -196,6 +196,20 @@ a.in:hover{color:var(--hot-ink);border-color:var(--hot)}
 .arch .bx{fill:var(--bg);stroke:var(--soft)}
 .arch .hl{fill:var(--ice);stroke:var(--ink)}
 .arch text{fill:var(--ink)}
+.arch-m{display:none}
+@media (max-width:600px){
+  .arch{padding:14px 12px;overflow:visible}
+  .arch svg{display:none}
+  .arch-m{display:grid;gap:0;font-size:14px;color:var(--ink);text-align:center}
+  .arch-m .nd{padding:10px 8px;background:var(--bg);border:1px solid var(--soft);font-weight:600}
+  .arch-m .sv{padding:10px;background:var(--ice);border:1px solid var(--ink)}
+  .arch-m .sv>b{display:block;margin-bottom:8px;font-size:14px}
+  .arch-m .sv .nd{font-weight:500;margin-top:6px}
+  .arch-m .sv .nd:first-of-type{margin-top:0}
+  .arch-m .ai{border:1px dashed var(--hot)}
+  .arch-m .ar{height:26px;display:grid;place-items:center;color:var(--muted);font-size:13px}
+  .arch-m .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+}
 
 /* 기술 */
 .skills{margin:0;border-top:2px solid var(--ink)}
@@ -453,6 +467,18 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
                   <path d="M426 176C400 176 392 178 368 178"/>
                 </g>
               </svg>
+              <div class="arch-m" aria-hidden="true">
+                <div class="nd">웹 화면</div>
+                <div class="ar">↓ 요청 · ↑ 응답</div>
+                <div class="sv"><b>Spring API 서버 · 담당</b>
+                  <div class="nd">졸업요건 계산 (규칙 기반)</div>
+                  <div class="nd">수강 계획 · 로드맵</div>
+                  <div class="nd">취업 준비 진단</div>
+                  <div class="nd ai">AI 응답 검증</div>
+                </div>
+                <div class="ar two"><span>↕ 저장 · 조회</span><span>↕ 문장 생성</span></div>
+                <div class="two"><div class="nd">MySQL</div><div class="nd">CLOVA Studio</div></div>
+              </div>
             </div>
             <ul class="tags"><li>Java Spring</li><li>CLOVA Studio</li><li>NCP</li><li>Cloud DB for MySQL</li></ul>
           </div>
