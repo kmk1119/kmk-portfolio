@@ -419,7 +419,8 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
           <div class="thumb shot"><img src="images/sentiment-dashboard.jpg" alt="공포·탐욕 지수 게이지가 51.1 중립을 가리키는 대시보드 화면" loading="lazy"></div>
           <div>
             <h3><a href="https://github.com/kmk1119/sentiment" target="_blank" rel="noopener">공포·탐욕 지수 대시보드</a></h3>
-            <p>네이버 금융 뉴스를 10분마다 수집하고 Gemini로 기사 제목의 감성을 채점해, 시장 분위기를 0~100 지수와 AI 브리핑(요약·호재·악재)으로 보여 줍니다. 설계와 구현을 혼자 했습니다.</p>
+            <p>PNP 백엔드 스쿼드의 미니 프로젝트로, 금융에 대한 관심을 살려 주제를 정했습니다. 시장 심리를 나타내는 공포·탐욕 지수를 뉴스 여론만으로 따라가 볼 수 있는지 확인해 보고 싶었습니다.</p>
+            <p>네이버 금융 뉴스를 10분마다 수집하고 Gemini로 기사 제목의 감성을 채점한 뒤, 기사들의 점수를 종합해 0~100 지수와 AI 브리핑(요약·호재·악재)으로 보여 줍니다. 설계와 구현을 혼자 했습니다.</p>
             <ul class="did">
               <li>기사를 하나씩 보내던 호출을 한 번의 묶음 요청으로 바꿔, API 호출을 기사 수만큼에서 1회로 줄였습니다.</li>
               <li>묶음 결과에서 빠진 기사만 단건으로 다시 채점하고, 그래도 실패하면 그 기사만 건너뛰게 했습니다.</li>
