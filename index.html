@@ -437,6 +437,21 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
         </li>
 
         <li class="row project">
+          <div class="thumb"><img src="images/coala-research-ui.jpg" alt="학생 순서도와 모범 답안 순서도를 비교하는 학습 화면" loading="lazy"></div>
+          <div>
+            <h3>순서도 비교 보고서와 AI 피드백 <span class="label">더코알라</span></h3>
+            <p>더코알라 연구원으로 일하며 개발한 코딩 교육 기능입니다. 학생이 문제를 풀고 나면 자기 순서도를 모범 답안 순서도와 나란히 비교하고, 무엇이 달랐는지 보고서로 정리합니다. AI가 이 보고서를 읽고 피드백을 줍니다. 2026 대한민국 교육박람회에서 방문객에게 직접 시연했습니다.</p>
+            <ul class="did">
+              <li>학생 순서도와 모범 답안 순서도를 한 화면에 띄우는 비교 창을 만들고, 순서도를 이미지로 저장할 수 있게 했습니다.</li>
+              <li>보고서는 문제와 학생별로 MySQL에 저장하고, 다시 제출하면 새 기록을 쌓지 않고 기존 기록을 수정하도록 했습니다.</li>
+              <li>Gemini가 학생 코드와 정답 코드의 구조 차이(반복문인지 공식인지, 변수를 어떻게 썼는지)를 먼저 파악한 뒤, 보고서가 그 차이를 제대로 짚었는지 판단하게 했습니다. 응답은 통과 여부와 조언을 담은 JSON으로 받았고, 조언은 정답을 알려 주지 않고 다시 볼 부분을 짚어 주도록 했습니다.</li>
+              <li>1부터 n까지 더하는 문제는 반복문 풀이와 가우스 공식 풀이가 모두 정답입니다. 학생이 고른 풀이에 따라 비교할 모범 답안과 AI 채점 기준을 나눴습니다.</li>
+            </ul>
+            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>React Flow</li><li>FastAPI</li><li>MySQL</li><li>Gemini API</li></ul>
+          </div>
+        </li>
+
+        <li class="row project">
           <div class="thumb"><img src="images/dijkstra.gif" alt="노드를 방문할 때마다 색이 바뀌는 다익스트라 애니메이션" loading="lazy"></div>
           <div>
             <h3>AI로 만든 알고리즘 시각화 학습법</h3>
