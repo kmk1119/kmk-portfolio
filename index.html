@@ -278,7 +278,7 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
         <p>막대 길이는 실제 기간</p>
       </div>
       <div class="tl-grid" id="tl"></div>
-      <div class="tl-key"><span><i></i>지난 활동</span><span><i class="h"></i>진행 중</span><span><i class="c"></i>대회 참가</span><span><i class="c h"></i>본선 진출</span><span><i class="p"></i>참가 예정</span></div>
+      <div class="tl-key"><span><i></i>지난 활동</span><span><i class="h"></i>진행 중</span><span><i class="c"></i>대회 참가</span><span><i class="c h"></i>본선 진출</span></div>
     </figure>
   </div>
 </section>
@@ -392,9 +392,10 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
           <div>
             <h3>대회 참가 기록</h3>
             <ul class="did">
-              <li>2026.01 · HUFS AI 학습혁신 공모전 본선 진출(상위 10팀), 발표</li>
-              <li>2025.12 · HUFS 코드페스티벌 Beginner 트랙 참가 (2026.12 재참가 예정)</li>
+              <li>2026.12 · HUFS 코드페스티벌 참가 (두 번째 참가)</li>
               <li>2026.11 · AI 캠퍼스 바이브코딩 경진대회 기획서 제출, 백엔드 담당</li>
+              <li>2026.01 · HUFS AI 학습혁신 공모전 본선 진출(상위 10팀), 발표</li>
+              <li>2025.12 · HUFS 코드페스티벌 Beginner 트랙 참가</li>
             </ul>
           </div>
         </li>
@@ -532,7 +533,7 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
 <script>
 {
   // 타임라인: 2025.03 ~ 2026.12, 실제 기간 비율로 그림 (위에서 아래로 시간순)
-  const START = 2025*12 + 2, END = 2026*12 + 12, NOW = 2026*12 + 10.95;
+  const START = 2025*12 + 2, END = 2026*12 + 12, NOW = 2026*12 + 11.85; // 기준 시점: 2026년 12월 (제출 마감 12.27)
   const m = s => { const [y, mo] = s.split('.').map(Number); return y*12 + mo - 1; };
   const P = v => (v - START) / (END - START) * 100;
   const pct = v => P(v).toFixed(2) + '%';
@@ -548,9 +549,9 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
     {at:'2025.12', t:'코드페스티벌', c:''},
     {at:'2026.01', t:'AI 공모전 본선', c:'win'},
     {at:'2026.11', t:'바이브코딩 경진대회', c:''},
-    {at:'2026.12', t:'코드페스티벌 예정', c:'plan'},
+    {at:'2026.12', t:'코드페스티벌', c:''},
   ];
-  const months = r => (r.to ? m(r.to) + 1 : m('2026.11') + 1) - m(r.from);
+  const months = r => (r.to ? m(r.to) + 1 : m('2026.12') + 1) - m(r.from);
   const row = r => {
     const a = m(r.from), b = r.to ? m(r.to) + 1 : NOW;
     return `<div class="tl-row${r.to ? '' : ' live'}"><div class="lb">${r.lb}<small>${r.from.slice(2)} – ${r.to ? r.to.slice(2) : '진행 중'} · ${months(r)}개월</small></div>`
