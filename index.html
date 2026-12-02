@@ -183,12 +183,12 @@ a.in:hover{color:var(--hot-ink);border-color:var(--hot)}
 .tags li::before{content:"#";color:var(--soft);margin-right:1px}
 .label{display:inline-block;margin-left:6px;padding:0 8px;border:1px solid var(--hot);font-size:13px;font-weight:600;color:var(--hot-ink);vertical-align:2px;line-height:1.6}
 .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;max-width:560px}
-.thumb.shot img{object-position:0 50%}
 .thumb.poster img{object-position:50% 0}
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
 .shots img{width:100%;border:1px solid var(--line)}
 .shots a:hover img{border-color:var(--ink)}
-@media (max-width:600px){.shots{grid-template-columns:minmax(0,1fr)}}
+.shots.dm{grid-template-columns:minmax(0,2.6fr) minmax(0,1fr);align-items:start}
+@media (max-width:600px){.shots,.shots.dm{grid-template-columns:minmax(0,1fr)}.shots.dm a:last-child{max-width:60%}}
 .photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
 
 /* 프로젝트 */
@@ -424,20 +424,21 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
       <h2 class="t" id="pj-t">프로젝트</h2>
       <ul class="rows">
         <li class="row project">
-          <div class="thumb shot"><img src="images/sentiment-dashboard.jpg" alt="공포·탐욕 지수 게이지가 51.1 중립을 가리키는 대시보드 화면" loading="lazy"></div>
+          <div class="thumb"><img src="images/sentiment-thumb.jpg" alt="지금 국내 증시는 탐욕, 지수 67.8로 표시된 대시보드 첫 화면" loading="lazy"></div>
           <div>
             <h3><a href="https://github.com/kmk1119/sentiment" target="_blank" rel="noopener">공포·탐욕 지수 대시보드</a></h3>
             <p>PNP 백엔드 스쿼드의 미니 프로젝트로, 금융에 대한 관심을 살려 주제를 정했습니다. 시장 심리를 나타내는 공포·탐욕 지수를 뉴스 여론만으로 따라가 볼 수 있는지 확인해 보고 싶었습니다.</p>
-            <p>네이버 금융 뉴스를 10분마다 수집하고 Gemini로 기사 제목의 감성을 채점한 뒤, 기사들의 점수를 종합해 0~100 지수와 AI 브리핑(요약·호재·악재)으로 보여 줍니다. 설계와 구현을 혼자 했습니다.</p>
+            <p>네이버 뉴스 증권 섹션의 기사를 10분마다 수집하고 Gemini로 기사 제목의 감성을 채점한 뒤, 기사들의 점수를 종합해 0~100 지수와 AI 브리핑(요약·호재·악재)으로 보여 줍니다. 설계와 구현을 혼자 했습니다.</p>
             <ul class="did">
               <li>기사를 하나씩 보내던 호출을 한 번의 묶음 요청으로 바꿔, API 호출을 기사 수만큼에서 1회로 줄였습니다.</li>
               <li>묶음 결과에서 빠진 기사만 단건으로 다시 채점하고, 그래도 실패하면 그 기사만 건너뛰게 했습니다.</li>
               <li>이미 저장한 URL은 다시 수집하지 않고, 지수와 브리핑은 캐시해 두었다가 새 기사가 들어올 때만 갱신했습니다.</li>
               <li>지수 계산 로직은 단위 테스트로 검증했습니다.</li>
+              <li>네이버 금융 주요뉴스 페이지가 브라우저에서 그려지는 새 페이지로 옮겨 가면서, 수집 결과가 0건인데도 '새 기사 없음'으로 조용히 넘어가는 문제를 찾았습니다. 서버에서 그려지는 증권 섹션으로 수집 대상을 바꾸고, 기사 목록을 찾지 못하면 경고 로그를 남기게 했습니다. 마지막 분석이 30분 넘게 멈추면 화면에도 경고가 뜹니다.</li>
             </ul>
-            <div class="shots">
-              <a href="images/sentiment-dashboard.jpg" target="_blank" rel="noopener"><img src="images/sentiment-dashboard.jpg" alt="지수 게이지, AI 브리핑, 지수 추이 그래프가 있는 대시보드 메인 화면" loading="lazy"></a>
-              <a href="images/sentiment-feed.jpg" target="_blank" rel="noopener"><img src="images/sentiment-feed.jpg" alt="기사별 감성 점수와 호재·악재 판정을 보여 주는 뉴스 피드" loading="lazy"></a>
+            <div class="shots dm">
+              <a href="images/sentiment-dashboard.jpg" target="_blank" rel="noopener"><img src="images/sentiment-dashboard.jpg" alt="지수 스펙트럼 막대, 오늘의 시장 요약, 체온 변화 그래프가 있는 데스크톱 화면" loading="lazy"></a>
+              <a href="images/sentiment-mobile.jpg" target="_blank" rel="noopener"><img src="images/sentiment-mobile.jpg" alt="같은 대시보드를 휴대폰 폭으로 본 화면" loading="lazy"></a>
             </div>
             <ul class="tags"><li>Java 25</li><li>Spring Boot 4</li><li>JPA</li><li>MySQL</li><li>Jsoup</li><li>Gemini API</li><li>Thymeleaf</li></ul>
           </div>

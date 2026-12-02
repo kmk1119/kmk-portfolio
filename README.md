@@ -19,7 +19,7 @@ UMC 11기 과제② 포트폴리오 페이지입니다. 빌드 과정 없이 `in
 | `coala-research-ui.jpg`, `coala-expo-demo.jpg`, `coala-expo-booth.jpg` | 활동 › 더코알라 연구원 |
 | `forum-badge.jpg`, `forum-stage.jpg` | 활동 › 클라우드/SaaS 포럼 서포터즈 |
 | `bandit-ssh.jpg` | 활동 › PNP 51기 스쿼드 |
-| `sentiment-dashboard.jpg`, `sentiment-feed.jpg` | 프로젝트 › 공포·탐욕 지수 대시보드 (썸네일과 본문 캡처) |
+| `sentiment-thumb.jpg`, `sentiment-dashboard.jpg`, `sentiment-mobile.jpg` | 프로젝트 › 공포·탐욕 지수 대시보드 (썸네일, 데스크톱·모바일 캡처) |
 | `vibecoding-poster.jpg` | 프로젝트 › 이중전공생 학업·진로 설계 서비스 썸네일 (대회 포스터) |
 | `dijkstra.gif` | 프로젝트 › 알고리즘 시각화 학습법 썸네일 |
 | `ai-contest-stage.jpg`, `ai-contest-desk.jpg` | 프로젝트 › 알고리즘 시각화 학습법 |
