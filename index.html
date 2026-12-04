@@ -287,7 +287,7 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
         <p>막대 길이는 활동 기간에 비례합니다</p>
       </div>
       <div class="tl-grid" id="tl"></div>
-      <div class="tl-key"><span><i></i>지난 활동</span><span><i class="h"></i>진행 중</span><span><i class="c"></i>대회 참가</span><span><i class="c h"></i>본선 진출</span></div>
+      <div class="tl-key"><span><i></i>지난 활동</span><span><i class="h"></i>진행 중</span><span><i class="c"></i>대회 참가</span><span><i class="c h"></i>본선 진출·수상</span></div>
     </figure>
   </div>
 </section>
@@ -620,7 +620,7 @@ footer a:hover{color:var(--hot-ink);border-color:var(--hot)}
     `<div class="layer"><div class="y26" style="left:${pct(y26)}"></div>${mo.join('')}<div class="today" style="left:${pct(NOW)}"><b>지금</b></div></div>`
     + `<div class="tl-row"><div></div><div class="years"><span style="left:0">2025</span><span style="left:${pct(y26)}">2026</span></div></div>`
     + rows.map(row).join('')
-    + `<div class="tl-row ev"><div class="lb">대회<small>${events.length}회 · 본선 1회</small></div><div class="track">${ev}</div></div>`
+    + `<div class="tl-row ev"><div class="lb">대회<small>${events.length}회 · 본선 1회 · 수상 1회</small></div><div class="track">${ev}</div></div>`
     + `<div class="tl-row axis" style="min-height:0"><div></div><div class="ticks">${ticks.join('')}</div></div>`;
   document.getElementById('tl').insertAdjacentHTML('afterend', `<ol class="ev-list">${events.map(e => `<li class="${e.c}"><b>${e.at.slice(2)}</b>${e.t}</li>`).join('')}</ol>`);
 
